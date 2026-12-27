@@ -1,0 +1,6 @@
+{
+  "name": "Horizon Bank ATM Simulation",
+  "description": "Interactive ATM banking simulation system with demo accounts, transactions, transfers, PIN management, and complete Java, JDBC, and MySQL college mini-project source code.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
